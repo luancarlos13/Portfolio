@@ -259,6 +259,12 @@ const projetos = [
         descricao: "O Projeto GTA VI é uma página web interativa inspirada no universo de Grand Theft Auto VI, desenvolvida com o objetivo de explorar conceitos de desenvolvimento Front-End, criação de interfaces visuais e interatividade com JavaScript. A proposta do projeto é apresentar uma experiência inspirada na identidade visual do jogo, permitindo que o usuário escolha seu personagem favorito por meio de avatares interativos.",
         imagem: "projects/GTA VI.jpeg",
         link: "https://luancarlos13.github.io/Projeto-GTA-VI/"
+    },
+
+     { titulo: "🟠 Projeto Naruto 🔵",
+        descricao: "Projeto desenvolvido com o objetivo de apresentar o universo de Naruto Clássico, um dos animes mais conhecidos mundialmente, criado por Masashi Kishimoto. O site reúne informações sobre a história do anime, seus principais personagens e suas famosas aberturas musicais, proporcionando uma experiência visual e nostálgica para os fãs da franquia.",
+        imagem: "projects/naruto.jpeg",
+        link: "https://luancarlos13.github.io/Projeto-Naruto/"
     }
 
 ];
