@@ -265,6 +265,12 @@ const projetos = [
         descricao: "Projeto desenvolvido com o objetivo de apresentar o universo de Naruto Clássico, um dos animes mais conhecidos mundialmente, criado por Masashi Kishimoto. O site reúne informações sobre a história do anime, seus principais personagens e suas famosas aberturas musicais, proporcionando uma experiência visual e nostálgica para os fãs da franquia.",
         imagem: "projects/naruto.jpeg",
         link: "https://luancarlos13.github.io/Projeto-Naruto/"
+    },
+
+     { titulo: "💙 Novembro Azul — Conscientização e Saúde Integral do Homem 💙",
+        descricao: "Projeto web desenvolvido para conscientização, prevenção e diagnóstico precoce do câncer de próstata e cuidado com a saúde masculina, publicado no GitHub Pages.",
+        imagem: "projects/novembro-azul.jpeg",
+        link: "https://luancarlos13.github.io/Novembro-Azul/"
     }
 
 ];
