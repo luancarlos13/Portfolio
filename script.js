@@ -1,6 +1,12 @@
 // Array com todos os projetos
 const projetos = [
 
+    { titulo: "Gerador com IA 🤖",
+        descricao: "Aplicação web interativa que permite descrever um estilo ou ideia visual em linguagem natural e gerar código CSS na hora, com visualização ao vivo do resultado na tela.",
+        imagem: "projects/gerador.jpeg",
+        link: "https://luancarlos13.github.io/Gerador/"
+    },
+
      { titulo: "✨ Dayane Constâncio — Estética, Cosmetologia & Terapia Capilar",
         descricao: "Landing page institucional desenvolvida para apresentar os serviços, a trajetória profissional, a galeria de procedimentos, resultados de antes e depois e os canais de agendamento de Dayane Constâncio, esteticista, cosmetóloga e terapeuta capilar.",
         imagem: "projects/dayane-estética.jpeg",
